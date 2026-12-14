@@ -140,12 +140,3 @@ The 10M run completed successfully on the recorded Windows/Java 17/Python 3.12/S
 uv sync --group dev
 uv run pytest
 ```
-
-## Publishing
-
-The GitHub Actions workflow runs the full test suite on pushes and pull requests.
-To publish, configure `csvdiffer` with PyPI Trusted Publishing for the
-`.github/workflows/ci-publish.yml` workflow and the `pypi` environment. Then
-push a version tag matching `pyproject.toml`, such as `v0.1.0`. The workflow
-checks the tag, runs pytest, builds the distributions, and publishes them to
-PyPI.
