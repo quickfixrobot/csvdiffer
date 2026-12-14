@@ -1,0 +1,30 @@
+{
+  "csv": {
+    "input_separator": ",",
+    "left_separator": null,
+    "right_separator": null,
+    "output_separator": ","
+  },
+  "primary_keys": {
+    "left": null,
+    "right": null
+  },
+  "comparison_fields": {
+    "left": null,
+    "right": null
+  },
+  "matching": {
+    "algorithm": "levenshtein",
+    "case_sensitive": false,
+    "trim": true,
+    "null_as_empty": true,
+    "first_character_must_match": false,
+    "partial_threshold": 0.0,
+    "max_candidate_pairs": 1000000,
+    "minimum_threshold_match_percentage": 75.00
+  },
+  "output": {
+    "percentage_scale": 2,
+    "include_unmatched": true
+  }
+}

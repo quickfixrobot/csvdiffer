@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvdiffer"
+version = "0.1.0"
+description = "Compare CSV files and report matching and differing rows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyspark>=3.5,<4.1",
+]
+
+[project.scripts]
+csvdiffer = "csvdiffer:csvdiff"
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+csvdiffer = ["config/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

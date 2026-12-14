@@ -1,1 +1,0 @@
-python ..\src\csvdiffer.py -s=, -o=outfile.txt -k="productno,productname" -c="productno,productname" data\input1.csv data\input2.csv
