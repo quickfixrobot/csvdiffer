@@ -1,0 +1,8 @@
+file1_row_num,file1_productno,file1_productname,file1_productquantity,file1_productprice,matching_percentage,file2_productno,file2_productname,file2_productquantity,file2_productprice,file2_row_num
+1,001,Apple,100,108.50,100.00%,001,Apple,100,108.50,4
+3,004,Pomegranate,50,45.00,100.00%,004,Pomegranate,50,45.00,1
+4,005,Muskmelon,25,30.00,100.00%,005,Muskmelon,25,30.00,2
+2,002,Orange,160,60.75,95.00%,002,Orange,160,60.95,5
+5,006,Watermelon,60,15.00,90.00%,006,Watermelon,60,20.00,3
+6,003,Grapes,200,75.55,0.00%,,,,,
+,,,,,0.00%,007,Banana,200,50.00,6
