@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "csvdiffer"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compare CSV files and report matching and differing rows"
 readme = "README.md"
 requires-python = ">=3.10"
